@@ -9,3 +9,7 @@ build/
 *.log
 
 backend/uploads/
+
+semantic/venv/
+__pycache__/
+*.pyc

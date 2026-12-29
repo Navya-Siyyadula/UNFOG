@@ -200,35 +200,6 @@ function App() {
 
           </div>
         </section>
-
-        <section className="matrix-section">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow">REQUIREMENTS</p>
-              <h3>Evidence Matrix</h3>
-            </div>
-
-            <span className="status-info">
-              Not analyzed
-            </span>
-          </div>
-
-          <div className="matrix">
-            <div className="matrix-header">
-              <span>ID</span>
-              <span>Requirement</span>
-              <span>Status</span>
-              <span>Evidence</span>
-            </div>
-
-            <div className="matrix-empty">
-              <p>No requirements analyzed yet.</p>
-              <span>
-                Upload a document and add requirements to begin.
-              </span>
-            </div>
-          </div>
-        </section>
       </main>
     </div>
   )
